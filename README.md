@@ -65,3 +65,15 @@ Webパフォーマンスの重要性をデータ（離脱率など）だけで�
 4.  各ローディングエフェクトのコンポーネントを作成する。
 5.  ボタンクリック時のオーバーレイ表示と、完了後の結果サマリー表示を実装する。
 6.  Netlifyにデプロイし、公開する。
+
+## 開発環境
+
+開発環境は Nix flake と direnv で用意します。[Nix](https://nixos.org/)（flakes を有効化）と [direnv](https://direnv.net/) を入れたうえで、リポジトリ直下で一度だけ `direnv allow` を実行してください（direnv を使わない場合は `nix develop`）。以降はディレクトリに入るだけで Node.js が使えます。
+
+```bash
+npm install
+npm run dev     # 開発サーバー
+npm run build   # dist/ にビルド
+```
+
+VS Code では [direnv 拡張](https://marketplace.visualstudio.com/items?itemName=mkhl.direnv)を入れると、エディタからも同じ Node.js を使えます。
